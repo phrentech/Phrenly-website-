@@ -384,6 +384,10 @@ gap: 52px; align-items: center;
 .vr-bar strong { color: #B4C4A8; }
 .vr-bar span { text-decoration: underline; text-underline-offset: 3px; }
 .vr-bar:hover span { color: #B4C4A8; }
+/* menu fit on smaller windows */
+.nav ul a, .nav > a { white-space: nowrap; }
+@media (max-width: 1120px) { .nav ul { gap: 14px; font-size: 12px; } }
+@media (max-width: 1000px) { .nav ul { display: none; } }
 </style>
 
 </head>
@@ -397,6 +401,7 @@ gap: 52px; align-items: center;
     <li><a href="/#exercises">The tools</a></li>
     <li><a href="/#pricing">Pricing</a></li>
     <li><a href="/for-clinicians">For clinicians</a></li>
+    <li><a href="/enterprise">For organizations</a></li>
     <li><a href="https://phrentech.com">PhrenTech</a></li>
     <li><a href="/vr">Phrenly VR</a></li>
   </ul>
@@ -530,6 +535,7 @@ gap: 52px; align-items: center;
     <li><a href="/privacy.html">Privacy Policy</a></li>
     <li><a href="/terms.html">Terms</a></li>
     <li><a href="/for-clinicians">For clinicians</a></li>
+    <li><a href="/enterprise">For organizations</a></li>
     <li><a href="https://phrentech.com">PhrenTech</a></li>
     <li><a href="mailto:hello@phrentech.com">Contact</a></li>
   </ul>

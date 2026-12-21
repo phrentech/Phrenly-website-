@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Phrenly VR for organizations: book a demo</title>
+<meta name="color-scheme" content="light only"/>
+<meta name="description" content="Phrenly VR gives your organization a virtual waiting room and therapy space, with dashboards for your team. See how it looks and book a demo."/>
+<link rel="canonical" href="https://phrenly.com/enterprise"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Phrenly"/>
+<meta property="og:title" content="Phrenly VR for organizations"/>
+<meta property="og:description" content="A virtual waiting room and therapy space for the people you serve, with dashboards for your team. Book a demo."/>
+<meta property="og:url" content="https://phrenly.com/enterprise"/>
+<meta property="og:image" content="https://phrenly.com/og.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://phrenly.com/og.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet"/>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #1a2318; --ink2: #4a5e48; --ink3: #5d6f5a;
+  --sage: #8B9D83; --sage2: #6B8060; --sage3: #4A5D43; --sage-light: #B4C4A8; --sage-pale: #EEF3EB;
+  --off: #F4F6F2; --line: rgba(26,35,24,0.1);
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --wrap: 1180px;
+}
+html { scroll-behavior: smooth; color-scheme: light only; }
+body { font-family: var(--font); font-size: 17px; line-height: 1.5; color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; }
+img, video { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-weight: 600; letter-spacing: -0.04em; line-height: 1.06; text-wrap: balance; }
+p { text-wrap: pretty; }
+h2 { font-size: clamp(34px, 4.6vw, 60px); }
+h3 { font-size: 22px; letter-spacing: -0.02em; line-height: 1.2; }
+:focus-visible { outline: 2px solid var(--sage3); outline-offset: 3px; border-radius: 6px; }
+section[id] { scroll-margin-top: 70px; }
+
+.nav { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 12px max(20px, calc((100vw - var(--wrap)) / 2)); background: rgba(255,255,255,0.78); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--line); }
+.logo { font-size: 21px; font-weight: 700; letter-spacing: -0.03em; text-decoration: none; }
+.logo span { color: var(--sage2); }
+.nav ul { display: flex; gap: 28px; list-style: none; font-size: 13px; font-weight: 500; color: var(--ink2); }
+.nav ul a { text-decoration: none; padding: 6px 0; }
+.nav ul a:hover { color: var(--ink); }
+.pill { display: inline-block; font-family: inherit; font-weight: 600; text-decoration: none; border-radius: 999px; border: 0; cursor: pointer; transition: transform 0.2s, background 0.2s; }
+.pill:hover { transform: translateY(-1px); }
+.pill:disabled { opacity: 0.6; cursor: default; transform: none; }
+.pill-dark { background: var(--ink); color: #fff; }
+.pill-dark:hover { background: var(--sage3); }
+.pill-light { background: #fff; color: var(--ink); }
+.pill-glass { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.4); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+.pill-s { font-size: 13px; padding: 9px 18px; white-space: nowrap; }
+.pill-l { font-size: 17px; padding: 16px 32px; }
+.text-link { font-size: 16px; font-weight: 600; color: var(--sage3); text-decoration: none; }
+.text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.sec { padding: 120px 20px 0; max-width: calc(var(--wrap) + 40px); margin: 0 auto; }
+.head { max-width: 760px; }
+.lede { margin-top: 18px; max-width: 640px; font-size: clamp(18px, 1.6vw, 21px); color: var(--ink2); }
+.wide { margin-top: 44px; }
+
+/* hero */
+.hero { position: relative; isolation: isolate; color: #fff; background: var(--ink); min-height: min(820px, calc(100vh - 62px)); display: flex; align-items: center; overflow: hidden; }
+.hero > img { position: absolute; top: 0; left: 0; width: 128%; max-width: none; height: 100%; object-fit: cover; object-position: 50% 35%; z-index: -2; }
+.hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(15,22,14,0.97) 0%, rgba(15,22,14,0.9) 38%, rgba(15,22,14,0.1) 60%, rgba(15,22,14,0) 100%); }
+.hero-in { width: 100%; max-width: calc(var(--wrap) + 40px); margin: 0 auto; padding: 80px 20px; }
+.hero h1 { font-size: clamp(42px, 5vw, 68px); max-width: 600px; }
+.hero p { margin-top: 20px; max-width: 500px; font-size: clamp(17px, 1.6vw, 20px); color: rgba(255,255,255,0.9); }
+.cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+
+/* the visit */
+.visit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.visit figure { border-radius: 32px; overflow: hidden; background: var(--off); }
+.visit img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.visit figcaption { padding: 24px 28px 28px; font-size: 16px; color: var(--ink2); }
+.visit strong { display: block; font-size: 21px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 6px; }
+.tour { border-radius: 36px; overflow: hidden; background: var(--ink); }
+.tour video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.under { margin-top: 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 28px; font-size: 16px; color: var(--ink2); }
+
+/* dashboards */
+.dash { margin-top: 120px; padding: 100px 0; background: linear-gradient(160deg, #e9f0e5 0%, #cfdcc8 55%, #b9cbb1 100%); }
+.dash .sec { padding-top: 0; }
+.tabs { display: inline-flex; gap: 4px; margin-top: 32px; padding: 5px; border-radius: 999px; background: rgba(255,255,255,0.6); }
+.tabs button { font: inherit; font-size: 15px; font-weight: 600; color: var(--ink2); padding: 11px 22px; border: 0; border-radius: 999px; background: none; cursor: pointer; }
+.tabs button[aria-selected="true"] { background: var(--ink); color: #fff; }
+.panel { margin-top: 24px; }
+.panel[hidden] { display: none; }
+.screen { border-radius: 24px; overflow: hidden; background: #fff; border: 1px solid rgba(255,255,255,0.9); box-shadow: 0 30px 80px rgba(42,58,38,0.22); }
+.screen img { width: 100%; height: auto; }
+.points { margin-top: 30px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.points h3 { font-size: 19px; margin-bottom: 6px; }
+.points p { font-size: 16px; color: #3d4f3b; }
+.panel .text-link { display: inline-block; margin-top: 26px; color: var(--ink); }
+
+/* settings */
+.fit { border-top: 1px solid var(--line); }
+.fit div { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); gap: 32px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.fit p { color: var(--ink2); }
+
+/* demo */
+.demo { margin-top: 120px; background: var(--ink); color: #fff; }
+.demo-in { max-width: calc(var(--wrap) + 40px); margin: 0 auto; padding: 100px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 64px; align-items: start; }
+.demo-copy p { margin-top: 20px; font-size: 18px; color: rgba(255,255,255,0.78); max-width: 480px; }
+.demo-copy a { color: var(--sage-light); }
+.form { display: grid; gap: 16px; background: #fff; color: var(--ink); border-radius: 32px; padding: 34px; }
+.form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form label, .form legend { font-size: 14px; font-weight: 600; }
+.form label > span { display: block; margin-bottom: 6px; }
+.form i { font-style: normal; font-weight: 400; color: var(--ink3); }
+.form input:not([type="radio"]), .form select, .form textarea { font: inherit; font-size: 16px; font-weight: 400; width: 100%; padding: 12px 14px; border-radius: 14px; border: 1px solid rgba(26,35,24,0.2); background: #fff; color: var(--ink); }
+.form textarea { min-height: 92px; resize: vertical; display: block; }
+.want { border: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.want legend { margin-bottom: 8px; }
+.want label { position: relative; cursor: pointer; }
+.want input { position: absolute; opacity: 0; inset: 0; }
+.want label > span { margin: 0; padding: 10px 17px; border-radius: 999px; background: var(--off); font-weight: 500; }
+.want input:checked + span { background: var(--sage3); color: #fff; }
+.want input:focus-visible + span { outline: 2px solid var(--sage3); outline-offset: 3px; }
+.form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form .pill { justify-self: start; }
+.msg { font-size: 15px; color: var(--ink2); }
+.msg:empty { display: none; }
+.msg.ok { color: var(--sage3); font-weight: 600; }
+.msg.err { color: #9c3a22; }
+
+.care { padding: 26px 20px; font-size: 13px; color: var(--ink3); text-align: center; }
+.footer { border-top: 1px solid var(--line); padding: 34px max(20px, calc((100vw - var(--wrap)) / 2)); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px 28px; font-size: 13px; color: var(--ink3); }
+.footer ul { display: flex; flex-wrap: wrap; gap: 10px 22px; list-style: none; }
+.footer ul a { text-decoration: none; }
+.footer ul a:hover { text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .nav ul { display: none; }
+  .sec { padding-top: 88px; }
+  .hero { min-height: 0; }
+  .hero > img { position: absolute; width: 100%; height: 340px; object-position: 53% 45%; }
+  .hero::before { background: linear-gradient(180deg, rgba(26,35,24,0) 200px, #1a2318 338px); }
+  .hero-in { padding: 320px 20px 44px; }
+  .visit, .points, .demo-in { grid-template-columns: minmax(0, 1fr); }
+  .visit figure, .tour { border-radius: 24px; }
+  .dash { margin-top: 88px; padding: 72px 0; }
+  .screen { border-radius: 18px; }
+  .points { gap: 20px; }
+  .fit div { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 22px 0; }
+  .demo { margin-top: 88px; }
+  .demo-in { padding: 72px 20px; gap: 36px; }
+  .form { padding: 24px 20px; border-radius: 26px; }
+  .form .row { grid-template-columns: minmax(0, 1fr); }
+  .footer { flex-direction: column; text-align: center; }
+  .footer ul { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .pill { transition: none; } }
+/* menu fit on smaller windows */
+.nav ul a, .nav > a { white-space: nowrap; }
+@media (max-width: 1120px) { .nav ul { gap: 14px; font-size: 12px; } }
+@media (max-width: 1000px) { .nav ul { display: none; } }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <a href="/" class="logo">Phren<span>ly</span></a>
+  <ul>
+    <li><a href="#visit">Phrenly VR</a></li>
+    <li><a href="#dashboards">Dashboards</a></li>
+    <li><a href="#fit">Who it's for</a></li>
+    <li><a href="/for-clinicians">For clinicians</a></li>
+    <li><a href="/universities">For universities</a></li>
+  </ul>
+  <a href="#demo" class="pill pill-dark pill-s">Book a demo</a>
+</nav>
+
+<header class="hero">
+  <img src="/vr/shots/waiting-room.jpg" alt="The Phrenly VR waiting room, with Aria the AI receptionist at the front desk" width="1600" height="1000"/>
+  <div class="hero-in">
+    <h1>Bring Phrenly&nbsp;VR to the people you care for.</h1>
+    <p>A virtual waiting room and therapy space for your organization. Clients check in, settle their nerves and meet your clinicians somewhere calm, from a headset, a laptop or a phone.</p>
+    <div class="cta">
+      <a href="#demo" class="pill pill-light pill-l">Book a demo</a>
+      <a href="/vr#try" class="pill pill-glass pill-l">Step inside now</a>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="visit">
+  <div class="head">
+    <h2>What a visit looks like</h2>
+    <p class="lede">These are real screens from Phrenly VR. The therapist shown is a sample.</p>
+  </div>
+  <div class="visit wide">
+    <figure><img src="/vr/shots/waiting-room-boards.jpg" alt="Aria at the reception desk, with a sign pointing to the session room" loading="lazy" width="1600" height="1000"/><figcaption><strong>They arrive</strong>Aria, the AI receptionist, says hello, checks them in and can book or move a session.</figcaption></figure>
+    <figure><img src="/vr/shots/exercise.jpg" alt="A box breathing exercise in a misty forest" loading="lazy" width="1600" height="1000"/><figcaption><strong>They settle in</strong>A breathing exercise or a short meditation helps the nerves ease before the session starts.</figcaption></figure>
+    <figure><img src="/vr/shots/session.jpg" alt="A therapist joining by video in a room that looks onto a garden" loading="lazy" width="1600" height="1000"/><figcaption><strong>They meet your clinician</strong>Your clinician joins by secure video in the place the client chose: a beach, a forest, a zen garden or a cozy office.</figcaption></figure>
+    <figure><img src="/vr/shots/companions.jpg" alt="Eight AI companions to choose from, on a beach at sunset" loading="lazy" width="1600" height="1000"/><figcaption><strong>They have company until next time</strong>On the days between sessions, they can sit with an AI companion and talk things through.</figcaption></figure>
+  </div>
+  <div class="tour wide">
+    <video controls playsinline preload="none" poster="/vr/shots/tour-poster.jpg" aria-label="A short tour of Phrenly VR"><source src="/vr/shots/tour.mp4" type="video/mp4"/></video>
+  </div>
+  <div class="under"><span>Runs in the browser, including on Meta Quest. Nothing to install.</span><a class="text-link" href="/vr">More about Phrenly VR</a></div>
+</section>
+
+<section class="dash" id="dashboards">
+  <div class="sec">
+    <div class="head">
+      <h2>What your team sees</h2>
+      <p class="lede">When people use the Phrenly app between sessions, your dashboard shows what is helping. Everything here is sample data.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Dashboards">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Clinician view</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Campus view</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+      <div class="screen"><picture><source media="(max-width: 700px)" srcset="/shots/clinician-dashboard-phone.jpg" width="680" height="1030"/><img src="/shots/clinician-dashboard.jpg" alt="Clinician dashboard with a sample client's weekly mood, skills practiced and session summary" width="1852" height="1332"/></picture></div>
+      <div class="points">
+        <div><h3>Progress at a glance</h3><p>Weekly mood and the skills each client practiced since you last met.</p></div>
+        <div><h3>A head start on the session</h3><p>A short summary of what the client wants to bring up, approved by them.</p></div>
+        <div><h3>Shared by choice</h3><p>Clients decide whether to share and can stop at any time. Conversations stay private.</p></div>
+      </div>
+      <a class="text-link" href="/clinician-dashboard.html">Open the clinician dashboard</a>
+    </div>
+    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <div class="screen"><picture><source media="(max-width: 700px)" srcset="/shots/campus-dashboard-phone.jpg" width="772" height="1582"/><img src="/shots/campus-dashboard.jpg" alt="Campus dashboard with sample figures for active students and sessions by hour" width="1852" height="1134"/></picture></div>
+      <div class="points">
+        <div><h3>When students reach out</h3><p>Sessions by hour, including the hours your center is closed.</p></div>
+        <div><h3>How the campus is doing</h3><p>Engagement, wellbeing and referrals across groups of students, with reports you can export.</p></div>
+        <div><h3>No student singled out</h3><p>There is no individual lookup, and groups too small to report stay hidden.</p></div>
+      </div>
+      <a class="text-link" href="/campus-dashboard.html">Open the campus dashboard</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fit">
+  <div class="head"><h2>Who it's for</h2></div>
+  <div class="fit wide">
+    <div><h3>Practices and clinics</h3><p>A welcoming front door for telehealth clients, and support for them between appointments.</p></div>
+    <div><h3>Universities and schools</h3><p>Somewhere for students to turn after hours and while they wait for an appointment. The Phrenly app is for ages 13 and up.</p></div>
+    <div><h3>Senior living and community programs</h3><p>Calm places to visit, guided exercises and a companion to talk with.</p></div>
+    <div><h3>Health systems and partners</h3><p>Phrenly inside your own program, with your name alongside ours.</p></div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="demo-in">
+    <div class="demo-copy">
+      <h2>Book a demo</h2>
+      <p>We'll walk you through Phrenly VR and the dashboards live, and you can ask us anything.</p>
+      <p>Enterprise pricing depends on who you serve and how you'd use Phrenly, so we work it out with you on the call.</p>
+      <p>Prefer email? Write to <a href="mailto:hello@phrentech.com?subject=Phrenly%20demo">hello@phrentech.com</a>.</p>
+    </div>
+    <form class="form" id="org-form" novalidate>
+      <fieldset class="want">
+        <legend>What would you like?</legend>
+        <label><input type="radio" name="want" value="Demo" checked/><span>A demo</span></label>
+        <label><input type="radio" name="want" value="Enterprise pricing"/><span>Enterprise pricing</span></label>
+        <label><input type="radio" name="want" value="Demo and enterprise pricing"/><span>Both</span></label>
+      </fieldset>
+      <div class="row">
+        <label><span>Name</span><input name="name" autocomplete="name" maxlength="120" required/></label>
+        <label><span>Work email</span><input name="email" type="email" autocomplete="email" maxlength="254" required/></label>
+      </div>
+      <div class="row">
+        <label><span>Organization</span><input name="organization" autocomplete="organization" maxlength="160" required/></label>
+        <label><span>Phone <i>(optional)</i></span><input name="phone" type="tel" autocomplete="tel" maxlength="40"/></label>
+      </div>
+      <label><span>Type of organization</span>
+        <select name="type" required>
+          <option value="">Choose one</option>
+          <option>Therapy practice or clinic</option>
+          <option>University or college</option>
+          <option>School or district</option>
+          <option>Senior living or community program</option>
+          <option>Health system, payer or employer</option>
+          <option>Partner or platform</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label><span>Anything we should know? <i>(optional)</i></span><textarea name="details" maxlength="600" placeholder="Who you serve, about how many people, good times to talk"></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"/></label></div>
+      <button class="pill pill-dark pill-l" type="submit">Request a call</button>
+      <div class="msg" id="org-msg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<p class="care">Aria and the companions are AI. They support care and never replace it. Phrenly is not an emergency service: in a crisis, call or text 988 (US) or your local emergency number.</p>
+
+<footer class="footer">
+  <a href="/" class="logo">Phren<span>ly</span></a>
+  <ul>
+    <li><a href="/privacy.html">Privacy Policy</a></li>
+    <li><a href="/terms.html">Terms</a></li>
+    <li><a href="/universities">For universities</a></li>
+    <li><a href="/for-clinicians">For clinicians</a></li>
+    <li><a href="/vr">Phrenly VR</a></li>
+    <li><a href="https://phrentech.com">PhrenTech</a></li>
+    <li><a href="mailto:hello@phrentech.com">Contact</a></li>
+  </ul>
+  <div>A <a href="https://phrentech.com">PhrenTech</a> product. © 2026 PhrenTech</div>
+</footer>
+
+<script>
+  // Dashboard tabs
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function show(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      var next = tabs[(i + 1) % tabs.length];
+      show(next); next.focus();
+    });
+  });
+
+  // Requests go to the Phrenly VR waitlist, marked as an organization.
+  var form = document.getElementById('org-form');
+  var msg = document.getElementById('org-msg');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = Object.fromEntries(new FormData(form));
+    var problem = !d.name.trim() ? 'Please add your name.'
+      : !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim()) ? 'Please enter a valid email address.'
+      : !d.organization.trim() ? 'Please add your organization.'
+      : !d.type ? 'Please choose the type of organization.' : '';
+    if (problem) { msg.className = 'msg err'; msg.textContent = problem; return; }
+    var note = [
+      'Wants: ' + d.want,
+      'Organization: ' + d.organization.trim(),
+      'Type: ' + d.type,
+      d.phone.trim() ? 'Phone: ' + d.phone.trim() : '',
+      d.details.trim() ? 'Details: ' + d.details.trim() : ''
+    ].filter(Boolean).join('\n').slice(0, 1000);
+    var button = form.querySelector('button');
+    button.disabled = true;
+    msg.className = 'msg';
+    msg.textContent = 'Sending…';
+    fetch('https://vr.phrenly.com/api/waitlist', {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ role: 'organization', name: d.name.trim(), email: d.email.trim(), note: note, website: d.website, source: 'phrenly.com/enterprise' })
+    }).then(function (res) {
+      if (!res.ok) throw new Error();
+      form.reset();
+      msg.className = 'msg ok';
+      msg.textContent = "Thank you. We'll be in touch to set a time.";
+    }).catch(function () {
+      msg.className = 'msg err';
+      msg.innerHTML = 'We couldn\'t send that just now. Please email <a href="mailto:hello@phrentech.com?subject=Phrenly%20demo">hello@phrentech.com</a>.';
+    }).then(function () { button.disabled = false; });
+  });
+</script>
+</body>
+</html>

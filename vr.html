@@ -221,6 +221,10 @@ img { display: block; max-width: 100%; }
   .footer { flex-direction: column; gap: 20px; text-align: center; padding: 32px 20px; }
   .footer-links { flex-wrap: wrap; justify-content: center; }
 }
+/* menu fit on smaller windows */
+.nav ul a, .nav > a { white-space: nowrap; }
+@media (max-width: 1120px) { .nav ul { gap: 14px; font-size: 12px; } }
+@media (max-width: 1000px) { .nav ul { display: none; } }
 </style>
 </head>
 <body>
@@ -234,6 +238,7 @@ img { display: block; max-width: 100%; }
     <li><a href="#places">Places</a></li>
     <li><a href="#pilot">Waitlist</a></li>
     <li><a href="/for-clinicians">For clinicians</a></li>
+    <li><a href="/enterprise">For organizations</a></li>
     <li><a href="https://phrentech.com">PhrenTech</a></li>
   </ul>
   <a href="#preview" class="nav-cta" data-try>Try Phrenly VR now</a>
@@ -469,6 +474,7 @@ img { display: block; max-width: 100%; }
     <li><a href="/privacy.html">Privacy Policy</a></li>
     <li><a href="/terms.html">Terms</a></li>
     <li><a href="/for-clinicians">For clinicians</a></li>
+    <li><a href="/enterprise">For organizations</a></li>
     <li><a href="https://phrentech.com">PhrenTech</a></li>
     <li><a href="mailto:hello@phrentech.com">Contact</a></li>
   </ul>
