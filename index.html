@@ -163,7 +163,7 @@ h3 { font-size: 22px; letter-spacing: -0.02em; line-height: 1.2; }
 .voice h2 { color: #fff; }
 .voice p { color: rgba(255,255,255,0.72); max-width: 600px; }
 .wave { display: flex; align-items: center; gap: 5px; height: 90px; margin: 26px 0 14px; }
-.wave i { width: 5px; border-radius: 3px; background: var(--sage-light); height: 20%; animation: wave 1.3s ease-in-out infinite alternate; }
+.wave i { flex: 0 1 5px; min-width: 0; width: 5px; border-radius: 3px; background: var(--sage-light); height: 20%; animation: wave 1.3s ease-in-out infinite alternate; }
 @keyframes wave { from { height: 12%; } to { height: var(--h, 80%); } }
 .ticks { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .ticks span { font-size: 13px; font-weight: 500; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.22); color: rgba(255,255,255,0.88); }
@@ -266,6 +266,8 @@ h3 { font-size: 22px; letter-spacing: -0.02em; line-height: 1.2; }
 .nav ul a, .nav > a { white-space: nowrap; }
 @media (max-width: 1120px) { .nav ul { gap: 14px; font-size: 12px; } }
 @media (max-width: 1000px) { .nav ul { display: none; } }
+/* keep the sound wave inside a phone screen */
+@media (max-width: 480px) { .wave { gap: 3px; max-width: 100%; } }
 </style>
 <script type="application/ld+json">
 {
