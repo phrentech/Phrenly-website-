@@ -262,6 +262,10 @@ h3 { font-size: 22px; letter-spacing: -0.02em; line-height: 1.2; }
   .breath-orb { transition: none; }
   .vr > img, .door-vr > img { transition: none; }
 }
+/* menu fit on smaller windows */
+.nav ul a, .nav > a { white-space: nowrap; }
+@media (max-width: 1120px) { .nav ul { gap: 14px; font-size: 12px; } }
+@media (max-width: 1000px) { .nav ul { display: none; } }
 </style>
 <script type="application/ld+json">
 {
@@ -304,6 +308,7 @@ h3 { font-size: 22px; letter-spacing: -0.02em; line-height: 1.2; }
     <li><a href="#pricing">Pricing</a></li>
     <li><a href="/universities">For universities</a></li>
     <li><a href="/for-clinicians">For clinicians</a></li>
+    <li><a href="/enterprise">For organizations</a></li>
   </ul>
   <a href="https://app.phrenly.com" class="pill pill-dark pill-s">Try Phrenly free</a>
 </nav>
@@ -483,6 +488,7 @@ h3 { font-size: 22px; letter-spacing: -0.02em; line-height: 1.2; }
     <li><a href="/terms.html">Terms</a></li>
     <li><a href="/universities">For universities</a></li>
     <li><a href="/for-clinicians">For clinicians</a></li>
+    <li><a href="/enterprise">For organizations</a></li>
     <li><a href="/vr">Phrenly VR</a></li>
     <li><a href="https://phrentech.com">PhrenTech</a></li>
     <li><a href="mailto:hello@phrentech.com">Contact</a></li>
